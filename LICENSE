@@ -1,0 +1,37 @@
+SIVASAKTHI STORES / E. KARTHICKEYAN — DUAL NOTICE LICENSE
+========================================================================
+
+PART A — PROPRIETARY COMMERCIAL LICENSE (Studio Additions & Tooling)
+Copyright (c) 2026 E. Karthickeyan (Sivasakthi Stores). All Rights Reserved.
+Owner: E. Karthickeyan | Company: Sivasakthi Stores | Brand: Sivasakthi Publishing Studio
+Address: #18, Mounasamy Street, Ambattur, Chennai 600053, Tamil Nadu, India
+Email: karthickeyan32@yahoo.co.in | Phone: +91 9841979392
+Engineering & Architecture Support: Help by Antigravity
+
+All original files authored by E. Karthickeyan / Sivasakthi Stores in this
+repository — including README.md, COMMERCIAL_PLAYBOOK.md, SECURITY.md,
+PRIVACY_POLICY.md, DISCLAIMER.md, scripts/editorial_audit.mjs, package.json,
+and examples/sample_draft.md — are proprietary commercial intellectual property.
+You may view this repository for evaluation or authorized collaboration only.
+Commercial resale, white-label redistribution, SaaS cloning, or client
+deployment of the Sivasakthi Editorial QA Suite requires written licensing from:
+E. Karthickeyan (karthickeyan32@yahoo.co.in).
+
+------------------------------------------------------------------------
+
+PART B — UPSTREAM MIT LICENSE NOTICE (skills/humanizer/SKILL.md)
+The skill definition in skills/humanizer/SKILL.md is derived from the open
+Humanizer skill specification (v4.0.0) and retains its original MIT License:
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of skills/humanizer/SKILL.md (the "Upstream Skill File"), to deal in the
+Upstream Skill File without restriction, including without limitation the
+rights to use, copy, modify, merge, publish, distribute, sublicense, and/or
+sell copies of the Upstream Skill File, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Upstream Skill File.
+
+THE UPSTREAM SKILL FILE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
