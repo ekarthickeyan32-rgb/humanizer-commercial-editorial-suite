@@ -1,0 +1,20 @@
+{
+  "name": "humanizer-commercial-editorial-suite",
+  "version": "1.0.0",
+  "description": "Commercial Editorial Humanization & Publishing QA Suite powered by Sivasakthi Publishing Studio — turns AI drafts into authentic human prose for KDP books, agencies, and SaaS workflows.",
+  "main": "scripts/editorial_audit.mjs",
+  "type": "module",
+  "scripts": {
+    "audit": "node scripts/editorial_audit.mjs examples/sample_draft.md",
+    "audit:json": "node scripts/editorial_audit.mjs examples/sample_draft.md --json"
+  },
+  "author": "E. Karthickeyan <karthickeyan32@yahoo.co.in> (Sivasakthi Stores)",
+  "license": "SEE LICENSE",
+  "keywords": [
+    "humanizer",
+    "editorial-qa",
+    "kdp-publishing",
+    "ai-writing-audit",
+    "sivasakthi-studio"
+  ]
+}
